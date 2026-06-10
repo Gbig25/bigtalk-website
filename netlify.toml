@@ -1,0 +1,5 @@
+# Static site: no build step needed. Netlify publishes the repo root.
+[build]
+  publish = "."
+
+# Netlify Forms picks up the enquiry form automatically (data-netlify="true").

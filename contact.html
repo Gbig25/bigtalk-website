@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Big Talk | Grant Bignell</title>
+<meta name="description" content="Get in touch with Big Talk. Book a free 1:1 call with Grant Bignell or send an enquiry. Working with clubs, schools and workplaces across Mackay, QLD & surrounds, and online Australia-wide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="index.html" class="brand"><span class="dot">BT</span> BigTalk.</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li class="nav-cta"><a href="https://calendly.com/g-bignell25/big-talk-planning-session" class="btn btn--primary" target="_blank" rel="noopener">Book a call</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="hero-tag"><span class="pulse"></span> Let's talk</span>
+    <h1>Get in touch</h1>
+    <p class="lead">Book a free, no-pressure call, or send an enquiry and we'll get back to you. Working with clubs, schools and workplaces across Mackay &amp; surrounds, and online Australia-wide.</p>
+    <div class="btn-row">
+      <a href="https://calendly.com/g-bignell25/big-talk-planning-session" class="btn btn--primary" target="_blank" rel="noopener">Book your free 1:1 call</a>
+      <a href="#enquiry" class="btn btn--ghost">Send an enquiry</a>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section class="section" id="enquiry">
+  <div class="wrap">
+    <div class="grid grid-2" style="gap:48px;align-items:start">
+      <div>
+        <span class="eyebrow">Enquiry form</span>
+        <h2>Send us a message</h2>
+        <p class="lead">Enter your contact information below and we'll answer any specific enquiries.</p>
+        <ul class="price" style="margin-top:24px">
+          <li>Prefer to talk? <b><a href="https://calendly.com/g-bignell25/big-talk-planning-session" target="_blank" rel="noopener" style="color:var(--blue)">Book a free call</a></b></li>
+          <li>Based in Mackay, North Queensland</li>
+          <li>In person locally &amp; online Australia-wide</li>
+        </ul>
+      </div>
+      <form class="form" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <input type="hidden" name="form-name" value="enquiry">
+        <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="grid grid-2" style="gap:16px">
+          <div class="field"><label for="first">First name</label><input id="first" name="first_name" type="text" autocomplete="given-name"></div>
+          <div class="field"><label for="last">Last name</label><input id="last" name="last_name" type="text" autocomplete="family-name"></div>
+        </div>
+        <div class="field"><label for="phone">Phone <span class="req">*</span></label><input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
+        <div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="msg">Please share any relevant information <span class="req">*</span></label><textarea id="msg" name="message" required placeholder="Tell us about your club, school, workplace or situation, details are appreciated."></textarea></div>
+        <label class="consent"><input type="checkbox" name="consent_service"> I consent to receive non-marketing text messages from BigTalk about BigTalk services. Message frequency varies; message &amp; data rates may apply. Reply STOP to opt out.</label>
+        <label class="consent"><input type="checkbox" name="consent_marketing"> I consent to receive marketing and promotional messages from BigTalk at the number provided. Frequency may vary; message &amp; data rates may apply. Reply STOP to opt out.</label>
+        <button type="submit" class="btn btn--green" style="width:100%">Submit</button>
+        <p class="form-note">By submitting you agree to be contacted about your enquiry.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot">BT</span> BigTalk.</div>
+        <p>Group &amp; individual wellbeing coaching, helping individuals and teams understand their emotions, build self-awareness and plan for the future.</p>
+        <p style="margin-top:10px">Mackay, North Queensland 🇦🇺</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="https://calendly.com/g-bignell25/big-talk-planning-session" target="_blank" rel="noopener">Book a free 1:1 call</a></li>
+          <li><a href="#enquiry">Enquiry form</a></li>
+          <li>bigtalk.au</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 BigTalk · Grant Bignell</span>
+      <span>Mackay, QLD &amp; surrounds</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const t=document.getElementById('navToggle'),n=document.getElementById('navLinks');
+  t&&t.addEventListener('click',()=>n.classList.toggle('open'));
+</script>
+</body>
+</html>

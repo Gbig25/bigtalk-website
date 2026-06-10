@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs / misc
+*.log
